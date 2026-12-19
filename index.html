@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Awaaz Voice Recorder: free voice recorder with offline Hindi voice to text, no ads</title>
+  <meta name="description" content="Free voice recorder for Android with Hindi and English voice to text that works offline. Record classes and meetings, get the words as text, Hindi voice typing. No ads, no login. By NavGurukul.">
+  <meta name="theme-color" content="#3A4FB8">
+  <link rel="icon" href="img/icon.png">
+  <link rel="canonical" href="https://navgurukul.github.io/awaaz-site/">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Awaaz Voice Recorder: Hindi & English voice to text, offline, no ads">
+  <meta property="og:description" content="Record classes, meetings and ideas. Get the words as text in Hindi or English, on your phone. Free, no ads.">
+  <meta property="og:image" content="https://navgurukul.github.io/awaaz-site/img/feature.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "SoftwareApplication",
+    "name": "Awaaz Voice Recorder",
+    "alternateName": ["Voice Recorder & Voice to Text", "आवाज़ रिकॉर्डर"],
+    "operatingSystem": "Android 8.0 or newer",
+    "applicationCategory": "UtilitiesApplication",
+    "description": "Free voice recorder with offline Hindi and English voice to text and Hindi voice typing. No ads, no login.",
+    "inLanguage": ["en", "hi"],
+    "offers": { "@type": "Offer", "price": "0", "priceCurrency": "INR" },
+    "downloadUrl": "https://play.google.com/store/apps/details?id=org.navgurukul.awaaz",
+    "publisher": { "@type": "Organization", "name": "NavGurukul", "url": "https://www.navgurukul.org/" }
+  }
+  </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      { "@type": "Question", "name": "Does Awaaz voice to text work without internet?",
+        "acceptedAnswer": { "@type": "Answer", "text": "Yes. Download the Hindi or English speech pack once (44 MB or 38 MB). After that, recordings turn into text on your phone with no internet." } },
+      { "@type": "Question", "name": "Is Awaaz free? Does it show ads?",
+        "acceptedAnswer": { "@type": "Answer", "text": "Awaaz is free and has no ads, no subscription and no login. It is made by NavGurukul, a non-profit." } },
+      { "@type": "Question", "name": "Can Awaaz write Hinglish (Hindi mixed with English)?",
+        "acceptedAnswer": { "@type": "Answer", "text": "Yes. Choose Hindi + English. Hindi words and the English words people mix in are written in Hindi script." } },
+      { "@type": "Question", "name": "Can I turn a WhatsApp voice note into text?",
+        "acceptedAnswer": { "@type": "Answer", "text": "Yes. In WhatsApp, share the voice note and pick Awaaz. It is copied into Awaaz and turned into text on your phone." } },
+      { "@type": "Question", "name": "Are my recordings uploaded anywhere?",
+        "acceptedAnswer": { "@type": "Answer", "text": "No. Recordings and text stay on your phone unless you share them yourself. Awaaz has no analytics and no tracking." } }
+    ]
+  }
+  </script>
+  <style>
+    :root { --indigo: #3A4FB8; --indigo-dark: #2D3C9F; --wash: #DDE1FF; --ink: #1B1C22; --muted: #50525F; --bg: #F7F7FC;
+      --white: #fff; --red: #D93A3A; --peach: #FFDCBC; --card: #EEEFF7; }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body { margin: 0; background: var(--bg); color: var(--ink); font: 400 18px/1.6 system-ui, -apple-system, "Segoe UI", Roboto, "Noto Sans", "Noto Sans Devanagari", sans-serif; }
+    a { color: var(--indigo-dark); }
+    h1, h2, h3 { line-height: 1.15; margin: 0; letter-spacing: -0.01em; }
+    h1 { font-size: clamp(34px, 5.5vw, 58px); font-weight: 800; }
+    h2 { font-size: clamp(26px, 3.6vw, 38px); font-weight: 800; margin-bottom: 12px; }
+    h3 { font-size: 20px; font-weight: 700; margin-bottom: 6px; }
+    p { margin: 0 0 12px; }
+    .wrap { max-width: 1120px; margin: 0 auto; padding: 0 20px; }
+    section { padding: 64px 0; }
+    .muted { color: var(--muted); }
+    header { padding: 16px 0; }
+    header .wrap { display: flex; align-items: center; gap: 12px; }
+    .brand { display: flex; align-items: center; gap: 10px; text-decoration: none; color: var(--ink); font-weight: 800; font-size: 22px; }
+    .brand img { width: 40px; height: 40px; border-radius: 10px; }
+    header nav { margin-left: auto; display: flex; gap: 18px; }
+    header nav a { text-decoration: none; color: var(--ink); font-weight: 600; font-size: 16px; }
+    .hero .wrap { display: grid; grid-template-columns: 1.1fr .9fr; gap: 40px; align-items: center; }
+    .hero h1 em { font-style: normal; color: var(--indigo); }
+    .lead { font-size: 20px; max-width: 580px; }
+    .play { display: inline-flex; align-items: center; gap: 12px; background: var(--ink); color: var(--white); border-radius: 14px;
+      padding: 10px 22px 10px 18px; min-height: 60px; text-decoration: none; margin: 24px 0 12px; }
+    .play svg { width: 26px; height: 26px; flex: none; }
+    .play span { display: flex; flex-direction: column; line-height: 1.15; }
+    .play small { font-size: 12px; letter-spacing: .05em; text-transform: uppercase; opacity: .85; }
+    .play b { font-size: 21px; }
+    .play:focus-visible { outline: 3px solid var(--red); outline-offset: 3px; }
+    .facts { display: flex; flex-wrap: wrap; gap: 10px; padding: 0; list-style: none; margin: 12px 0 0; }
+    .facts li { background: var(--white); border-radius: 20px; padding: 6px 14px; font-size: 15px; font-weight: 600; }
+    .phone { justify-self: center; width: min(320px, 80vw); border-radius: 36px; overflow: hidden; border: 10px solid #15161c;
+      box-shadow: 0 30px 60px rgba(27, 28, 34, .25); background: var(--white); }
+    .phone img { width: 100%; display: block; }
+    .white { background: var(--white); }
+    .grid { display: grid; gap: 20px; grid-template-columns: repeat(3, 1fr); }
+    .card { background: var(--card); border-radius: 20px; padding: 22px; }
+    .card p { font-size: 16px; margin: 0; }
+    .shots { display: flex; gap: 18px; overflow-x: auto; padding-bottom: 8px; scroll-snap-type: x mandatory; }
+    .shots img { width: 230px; flex: none; border-radius: 18px; scroll-snap-align: start; box-shadow: 0 8px 24px rgba(27, 28, 34, .12); }
+    .hi { background: var(--wash); }
+    .faq details { background: var(--white); border-radius: 16px; padding: 16px 20px; margin-bottom: 12px; }
+    .faq summary { font-weight: 700; cursor: pointer; }
+    .faq details p { margin: 10px 0 0; }
+    footer { padding: 32px 0 48px; font-size: 15px; }
+    footer .wrap { display: flex; flex-wrap: wrap; gap: 16px 28px; }
+    @media (max-width: 820px) {
+      .hero .wrap, .grid { grid-template-columns: 1fr; }
+      header nav { display: none; }
+      section { padding: 44px 0; }
+    }
+  </style>
+</head>
+<body>
+<header><div class="wrap">
+  <a class="brand" href="./"><img src="img/icon.png" alt="">Awaaz</a>
+  <nav><a href="#features">Features</a><a href="#hindi">हिंदी</a><a href="#faq">Questions</a><a href="privacy.html">Privacy</a></nav>
+</div></header>
+
+<main>
+<section class="hero"><div class="wrap">
+  <div>
+    <h1>Voice recorder with <em>Hindi voice to text</em>, offline</h1>
+    <p class="lead">Record classes, meetings and ideas. Get the words as text in Hindi, English or Hinglish, made on your phone. Free, with no ads and no login.</p>
+    <a class="play" href="https://play.google.com/store/apps/details?id=org.navgurukul.awaaz&amp;referrer=utm_source%3Dawaaz-site%26utm_medium%3Dhero">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#34A853" d="M3.6 1.8 13.4 12 3.6 22.2c-.4-.2-.6-.6-.6-1.1V2.9c0-.5.2-.9.6-1.1z"/><path fill="#FBBC04" d="m16.7 8.7-3.3 3.3 3.3 3.3 3.7-2.1c1-.6 1-1.9 0-2.5z"/><path fill="#4285F4" d="M3.6 1.8c.3-.2.8-.2 1.2 0l11.9 6.9-3.3 3.3z"/><path fill="#EA4335" d="m13.4 12 3.3 3.3-11.9 6.9c-.4.2-.9.2-1.2 0z"/></svg>
+      <span><small>Get it on</small><b>Google Play</b></span>
+    </a>
+    <ul class="facts"><li>No ads</li><li>Works offline</li><li>Free</li><li>Hindi + English</li><li>No login</li></ul>
+  </div>
+  <div><img src="img/feature.png" alt="Awaaz Voice Recorder: voice to text in Hindi and English, no ads, works offline, free" width="1024" height="500" style="width:100%;height:auto;border-radius:24px"></div>
+</div></section>
+
+<section id="features" class="white"><div class="wrap">
+  <h2>Everything a voice recorder should do, and the words as text</h2>
+  <p class="muted">The paid recorders cost money. The free ones show ads, and their voice to text needs the internet. Awaaz does it all on your phone.</p>
+  <div class="grid" style="margin-top:28px">
+    <div class="card"><h3>Records with the screen off</h3><p>One big button. Pause and resume, no time limit. Keeps going when you lock the phone or open another app. If the phone closes the app, the recording is still saved.</p></div>
+    <div class="card"><h3>Voice to text, offline</h3><p>Turn a recording into text in Hindi, English or Hindi mixed with English. Your audio is never uploaded. Tap a line to hear that part again.</p></div>
+    <div class="card"><h3>Hindi voice typing</h3><p>Speak and the words appear. Save it as a note, copy it into WhatsApp or email, or share it.</p></div>
+    <div class="card"><h3>WhatsApp voice notes as text</h3><p>Got a long voice note? Share it to Awaaz and read it instead of listening.</p></div>
+    <div class="card"><h3>Search, edit, share as PDF</h3><p>Search across every recording. Fix names and numbers. Share the audio as .m4a, the text as text or a PDF.</p></div>
+    <div class="card"><h3>Listen faster</h3><p>Speed from 0.5x to 2x, skip silence, jump back or forward 10 seconds.</p></div>
+  </div>
+</div></section>
+
+<!-- SCREENSHOTS -->
+
+<section id="hindi" class="hi" lang="hi"><div class="wrap">
+  <h2>आवाज़ रिकॉर्डर: बिना इंटरनेट हिंदी वॉइस टू टेक्स्ट</h2>
+  <p>क्लास, मीटिंग और अपने विचार रिकॉर्ड करें। बोली गई बातें हिंदी, अंग्रेज़ी या हिंग्लिश टेक्स्ट में पाएं, आपके फ़ोन पर ही। स्क्रीन बंद होने पर भी रिकॉर्डिंग चलती रहती है। हिंदी वॉइस टाइपिंग से बोलकर लिखें। WhatsApp वॉइस नोट को टेक्स्ट में पढ़ें।</p>
+  <p><b>मुफ़्त। कोई विज्ञापन नहीं। कोई लॉगिन नहीं।</b> आपकी रिकॉर्डिंग आपके फ़ोन से बाहर नहीं जाती।</p>
+  <a class="play" href="https://play.google.com/store/apps/details?id=org.navgurukul.awaaz&amp;referrer=utm_source%3Dawaaz-site%26utm_medium%3Dhindi">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#34A853" d="M3.6 1.8 13.4 12 3.6 22.2c-.4-.2-.6-.6-.6-1.1V2.9c0-.5.2-.9.6-1.1z"/><path fill="#FBBC04" d="m16.7 8.7-3.3 3.3 3.3 3.3 3.7-2.1c1-.6 1-1.9 0-2.5z"/><path fill="#4285F4" d="M3.6 1.8c.3-.2.8-.2 1.2 0l11.9 6.9-3.3 3.3z"/><path fill="#EA4335" d="m13.4 12 3.3 3.3-11.9 6.9c-.4.2-.9.2-1.2 0z"/></svg>
+    <span><small>डाउनलोड करें</small><b>Google Play</b></span>
+  </a>
+</div></section>
+
+<section id="faq" class="faq"><div class="wrap">
+  <h2>Questions</h2>
+  <details><summary>Does voice to text work without internet?</summary><p>Yes. Download the Hindi or English speech pack once (44 MB or 38 MB), preferably on Wi-Fi. After that, recordings turn into text on your phone with no internet.</p></details>
+  <details><summary>Is it really free? Are there ads?</summary><p>Awaaz is free, with no ads, no subscription and no login. It is made by NavGurukul, a non-profit in India.</p></details>
+  <details><summary>How good is the text?</summary><p>It is a draft made by your phone: good enough to search and skim, and easy to fix. Clear speech close to the phone works best. Check names and numbers before you share.</p></details>
+  <details><summary>Can it write Hinglish?</summary><p>Yes. Choose Hindi + English. The English words people mix in are written in Hindi script.</p></details>
+  <details><summary>Can I turn a WhatsApp voice note into text?</summary><p>Yes. In WhatsApp, long-press the voice note, tap Share, and pick Awaaz.</p></details>
+  <details><summary>Where are my recordings kept?</summary><p>Inside the app on your phone. You can share any recording as an .m4a file or save a copy to your phone's Recordings folder. Nothing is uploaded, and the app has no analytics.</p></details>
+  <details><summary>Which phones does it work on?</summary><p>Android 8.0 or newer. It is built to run on low-cost phones with 3 GB of memory.</p></details>
+</div></section>
+</main>
+
+<footer><div class="wrap">
+  <span>© NavGurukul Foundation for Social Welfare</span>
+  <a href="privacy.html">Privacy policy</a>
+  <a href="mailto:awaaz-feedback@agentmail.to">Feedback: awaaz-feedback@agentmail.to</a>
+  <a href="https://play.google.com/store/apps/dev?id=7281346806084799049">More free apps from NavGurukul</a>
+  <a href="https://www.navgurukul.org/">navgurukul.org</a>
+</div></footer>
+</body>
+</html>

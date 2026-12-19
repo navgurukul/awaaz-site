@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://navgurukul.github.io/awaaz-site/sitemap.xml
