@@ -18,7 +18,7 @@
 <p><a href="./">← Awaaz Voice Recorder</a></p>
 <h1>Privacy policy</h1>
 <p>Awaaz Voice Recorder ("Awaaz", Android package <code>org.navgurukul.awaaz</code>) is made by NavGurukul Foundation for
-Social Welfare, a non-profit in India. Last updated 23 December 2026.</p>
+Social Welfare, a non-profit in India. Last updated 1 January 2027.</p>
 
 <h2>The short version</h2>
 <p>Your recordings, their text and your notes stay on your phone unless you share them. The only thing the app sends is
@@ -28,7 +28,7 @@ anonymous usage counts, and you can switch that off. We never sell data. There a
 <p>To see whether the app helps people and where they stop, it uses Google Analytics for Firebase to count:</p>
 <ul>
   <li>a recording being saved, and its length in minutes;</li>
-  <li>text being made from a recording, or failing, with the length in minutes and whether it was Hindi or English;</li>
+  <li>text being made from a recording, or failing, with the length in minutes and, if it was Hindi or English, which of the two;</li>
   <li>a recording's sound being cleaned, and its length in minutes;</li>
   <li>a dictated note being saved;</li>
   <li>something being shared or saved to the phone, and in which form (audio, text, PDF, text file or WAV);</li>
@@ -50,11 +50,12 @@ anonymous usage counts, and you can switch that off. We never sell data. There a
 you always know the microphone is on. Recording continues with the screen off until you stop it.</p>
 
 <h2>Voice to text</h2>
-<p>Text is made on your phone by an offline speech model. Your audio is never sent to us or anyone else for this.</p>
+<p>Text is made on your phone by an offline speech model. If you let the app detect the language, that also happens on your phone. Your audio is never sent to us or anyone else for this.</p>
 
 <h2>Internet use</h2>
-<p>The app uses the internet to download a speech pack (Hindi or English) when you ask for one, and to send the
-anonymous usage counts above. The download comes from GitHub (github.com, run by GitHub, Inc.) or, if that fails, from alphacephei.com (the models' publisher).
+<p>The app uses the internet to download a speech pack when you ask for one, and to send the
+anonymous usage counts above. The download comes from GitHub (github.com, run by GitHub, Inc.) or, if that fails, from Hugging Face (huggingface.co, run by
+Hugging Face, Inc.). Versions of the app before 0.1.15 use alphacephei.com (the publisher of their speech models) instead of Hugging Face.
 Like any download, those servers see your IP address and the file requested; no other information is sent with the download.</p>
 
 <h2>Sharing</h2>
